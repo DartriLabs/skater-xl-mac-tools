@@ -1,0 +1,23 @@
+# Publish only the tools. Keep game files, logs, keys, and build output local.
+*
+!/Controller/
+!/Scripts/
+!/Sources/
+!/Tests/
+!/.gitignore
+!/README.md
+!/Controller/.gitignore
+!/Controller/BridgeSelfCheck.mm
+!/Controller/BridgeStateCheck.mm
+!/Controller/Makefile
+!/Controller/README.md
+!/Controller/SkaterXLGameController.h
+!/Controller/SkaterXLGameController.mm
+!/Scripts/Board.swift
+!/Scripts/build.sh
+!/Scripts/normalize-hfs.py
+!/Sources/ControllerPanel.swift
+!/Sources/GameCopy.swift
+!/Sources/Installer.swift
+!/Sources/Launch.swift
+!/Tests/InstallCheck.swift
